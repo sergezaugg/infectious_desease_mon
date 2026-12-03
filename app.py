@@ -20,7 +20,7 @@ css = Path("styles/styles.css").read_text(encoding="utf-8")
 st.html(f"<style>{css}</style>")
 
 # include custom v&© tag
-st.markdown("""<div class="app-label">v1.3.4<br>© 2026 Serge Zaugg</div>""", unsafe_allow_html=True)
+st.markdown("""<div class="app-label">v1.3.5<br>© 2026 Serge Zaugg</div>""", unsafe_allow_html=True)
 
 #-------------------------------
 # (1) data prep - do once on app start 

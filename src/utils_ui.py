@@ -30,11 +30,11 @@ def make_line_plot_with_vref(df, y_title, height, colo):
         template="plotly_dark", 
         color_discrete_sequence = colo, 
         )
-    _ = fig.update_xaxes(showline=True, linewidth=1, linecolor='white', mirror=True)
-    _ = fig.update_yaxes(showline=True, linewidth=1, linecolor='white', mirror=True)
+    _ = fig.update_xaxes(showline=True, linewidth=1, linecolor='#525252', mirror=True, automargin=False, )
+    _ = fig.update_yaxes(showline=True, linewidth=1, linecolor='#525252', mirror=True, automargin=False, )
     _ = fig.update_layout(xaxis_title='Date', yaxis_title=y_title)
     _ = fig.update_layout(paper_bgcolor="#000000") # "#350030"
-    _ = fig.update_layout(margin=dict(l=7, r=7, t=1, b=1))
+    _ = fig.update_layout(margin=dict(l=10, r=10, t=10, b=10))
     _ = fig.update_layout(xaxis_title_font_size=15)
     _ = fig.update_layout(yaxis_title_font_size=15)
     _ = fig.update_layout(xaxis_tickfont_size=15)
@@ -57,12 +57,12 @@ def make_simple_fig(df, height, colo):
         color_discrete_sequence = colo ,
         labels = {'date' :'Date', 'incValue': 'Incidence'}
         )
-    _ = fig.update_xaxes(showline=True, linewidth=1, linecolor='white', mirror=True)
-    _ = fig.update_yaxes(showline=True, linewidth=1, linecolor='white', mirror=True)
+    _ = fig.update_xaxes(showline=True, linewidth=1, linecolor='#525252', mirror=True, automargin=False, )
+    _ = fig.update_yaxes(showline=True, linewidth=1, linecolor='#525252', mirror=True, automargin=False, )
     _ = fig.update_layout(paper_bgcolor="#000000") # "#350030"
     _ = fig.update_xaxes(showgrid=False)
     _ = fig.update_yaxes(showgrid=False)
-    _ = fig.update_layout(margin=dict(l=50, r=30, t=30, b=40))
+    _ = fig.update_layout(margin=dict(l=50, r=30, t=30, b=50))
     return(fig)
 
 @st.cache_data

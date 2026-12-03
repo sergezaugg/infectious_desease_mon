@@ -4,6 +4,8 @@ primaryColor="#2198cf"
 backgroundColor="#000000"
 secondaryBackgroundColor="#000000"
 textColor="#ffffff"
-font="sans serif"
+borderColor = "#525252"
 linkColor='#2198cf'
+
+font="sans serif"
 baseRadius = "none"

@@ -134,21 +134,21 @@ fig_counts = make_hexagon_plot(df_one_per_canton = df_counts, resp_var = 'value'
 # time-zoom fig
 with cont01:
     st.caption("Weekly Inc. all CH" + " -- " +infotext_incide, text_alignment  = "left")
-    st.plotly_chart(figm, use_container_width=True, theme=None)
+    st.plotly_chart(figm, use_container_width=True, theme="streamlit")
 
 # line-plot feedback to user 
 with cx1:
-    st.plotly_chart(fig_lin_b, use_container_width=True, theme=None)
+    st.plotly_chart(fig_lin_b, use_container_width=True, theme="streamlit")
 
 # main hexagon plots 
 with cont10:
     st.caption("Average Weekly Incidence by canton" + " -- " + infotext_incide, text_alignment  = "left")
-    st.plotly_chart(fig_incide, use_container_width=False, theme=None, )
+    st.plotly_chart(fig_incide, use_container_width=False, theme="streamlit", )
     # st.caption("Incidence values are normalized by canton's population")
 
 with cont12:
     st.caption("Average Weekly Count by canton" + " -- " + infotext_incide, text_alignment  = "left")
-    st.plotly_chart(fig_counts, use_container_width=False, theme=None, )
+    st.plotly_chart(fig_counts, use_container_width=False, theme="streamlit", )
     # st.caption("Counts are NOT normalized by canton's population")
 
 

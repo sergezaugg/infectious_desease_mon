@@ -169,7 +169,7 @@ else:
 # display full past year 
 with cont01:
     st.caption("Weekly Incidence (All CH)" + " -- " + "Past 6 months", text_alignment  = "left")
-    st.plotly_chart(fig_lin_b, use_container_width=True, theme=None)
+    st.plotly_chart(fig_lin_b, use_container_width=True, theme="streamlit")
 
 if fig_map is  None:
     with cont02:
@@ -178,18 +178,18 @@ else:
     # display time-zoom 
     with cont02:
         st.caption("Weekly Incidence (All CH)" + " -- " +infotext_incide, text_alignment  = "left")
-        st.plotly_chart(figm, use_container_width=True, theme=None)
+        st.plotly_chart(figm, use_container_width=True, theme="streamlit")
     # display main hexagon plots 
     with cont10:
         st.caption("Weekly Average by canton" + " -- " + infotext_incide, text_alignment  = "left")
-        st.plotly_chart(fig_map, use_container_width=False, theme=None, )
+        st.plotly_chart(fig_map, use_container_width=False, theme="streamlit", )
     # display bar-plots    
     with cont12:
         st.caption("Weekly Average by subgroups" + " -- " + infotext_incide, text_alignment  = "left")
         x1,x2 = st.columns(2)
-        x1.plotly_chart(fig_bar_typ, use_container_width=False, theme=None, key = "adfbweqodfb")
-        x1.plotly_chart(fig_bar_sex, use_container_width=False, theme=None, key = "adffgbvbdfb")
-        x2.plotly_chart(fig_bar_age, use_container_width=False, theme=None, key = "addfbnfbdfb")
+        x1.plotly_chart(fig_bar_typ, use_container_width=False, theme="streamlit", key = "adfbweqodfb")
+        x1.plotly_chart(fig_bar_sex, use_container_width=False, theme="streamlit", key = "adffgbvbdfb")
+        x2.plotly_chart(fig_bar_age, use_container_width=False, theme="streamlit", key = "addfbnfbdfb")
 
 
 

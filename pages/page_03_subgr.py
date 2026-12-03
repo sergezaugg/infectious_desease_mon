@@ -40,5 +40,5 @@ with c0:
     ss.fig_all_oblig.add_hline(y=ss.cutoff_obli, line_dash="dot", line_color="grey", line_width=1, row = 1)
   
 with c1:
-    st.plotly_chart(ss.fig_all_oblig,  use_container_width=True, theme=None, config={"displayModeBar": False}, key = "k001")
+    st.plotly_chart(ss.fig_all_oblig,  use_container_width=True, theme="streamlit", config={"displayModeBar": False}, key = "k001")
 
